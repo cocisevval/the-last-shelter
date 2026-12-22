@@ -1,0 +1,47 @@
+#splash{position:fixed;inset:0;z-index:10;display:grid;align-content:center;justify-items:center;color:#f6e5ba;background:radial-gradient(ellipse at 50% 48%,#1b424b,#091d2b 55%,#06141e);animation:fadeOut 2.85s both;cursor:pointer;text-align:center;padding:18px}
+#splash strong{font:700 clamp(50px,14vw,96px) Georgia;letter-spacing:.18em;padding-left:.18em;text-shadow:0 0 32px #ffd68e45}
+#splash .credit{font-size:clamp(14px,2.6vw,17px);margin-top:16px;line-height:1.7}
+#splash img{width:58px;filter:drop-shadow(0 0 16px #efc47455)}
+@keyframes fadeOut{0%,78%{opacity:1}100%{opacity:0}}
+.credit{color:#c4dedb;text-align:center;font-size:13px;line-height:1.6}
+.credit b{color:#ffdc98;letter-spacing:.09em}
+#lang{font-size:14px;min-width:46px;color:#ffdc98}
+@media(max-width:420px){header{left:2%;right:2%}#brand{font-size:16px;gap:4px}#brand svg{width:17px}header button{min-width:40px;padding:8px}}
+@media(max-width:350px){#brand svg{display:none}#brand{font-size:14px}}
+@media(max-height:520px) and (orientation:landscape){#stamp{font-size:6vw}}
+@media(prefers-reduced-motion:reduce){#splash{animation:none}}
+@media(max-width:740px) and (orientation:portrait){html[lang=en] #stamp{font-size:min(9.5vw,5svh);letter-spacing:-.04em}html[lang=en] #stamp em{margin-top:5px}#panel{margin-bottom:12px}}
+@media(min-width:741px){html[lang=en] #stamp{font-size:6.6vw}}
+
+#splash img{width:112px}
+#panel .tailor{display:flex;align-items:center;justify-content:space-between;text-align:center;margin:6px 0}
+#panel .tailor button{width:46px;font-size:22px;padding:0;border-radius:50%}
+.tailor strong{display:block;font-size:17px}
+#panel .back{box-shadow:none;background:transparent;border:none;color:#c6dfda}
+#panel:has(.tailor) h1{font-size:clamp(21px,3.2vw,30px);margin:6px 0}
+@media(max-height:520px){#panel .tailor{margin:0}#panel:has(.tailor)>small{display:none}#panel .tailor button{min-height:38px;width:38px}}
+#panel:has(.reel) h1{font-size:clamp(24px,3vw,34px);margin:4px 0}
+#panel .caption{font:bold clamp(18px,2vw,24px)/1.28 Georgia;color:#ffe5aa;margin:14px 0;min-height:2.65em;text-wrap:balance}
+.objective{font-size:15px;color:#c3dddf;line-height:1.45}
+.objective b{display:block;color:#91dfc5;margin-top:5px}
+.filmbar{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin:10px 0}
+.filmbar details{margin:0;flex:1}
+.filmbar summary{color:#bce2db;cursor:pointer;padding:9px 0;font-size:14px}
+#panel .filmbar button{width:42px;min-height:40px;font-size:23px;margin:0;padding:0}
+@media(max-height:520px){#panel:has(.reel){margin-top:65px}#panel .caption{margin:5px 0;min-height:0}.filmbar{margin:4px 0}.objective{font-size:13px}}
+@media(max-width:740px) and (orientation:portrait){
+ main:has(.reel){align-items:flex-start}
+ #panel:has(.reel){margin-top:36svh;padding:16px}
+ #panel .caption{margin:9px 0}
+}
+#speech{position:absolute;top:0;left:0;z-index:1;pointer-events:none;max-width:min(68vw,270px);padding:9px 14px;border-radius:17px;background:#fff4d7;color:#182e3b;font:700 clamp(14px,1.35vw,18px)/1.23 system-ui;text-align:center;filter:drop-shadow(0 4px 6px #04182475);transform-origin:bottom left}
+#speech:after{content:'';position:absolute;top:99%;left:var(--pin);border:9px solid transparent;border-top:12px solid #fff4d7;transform:translateX(-50%)}
+#panel .caption{display:none}
+#panel .objective{margin-top:15px}
+#panel:has(.tailor) small{font-size:12px}
+@media(max-height:520px){#speech{font-size:12px;padding:5px 9px;max-width:205px}}
+.reunion #brand,.reunion #pause{visibility:hidden}
+#lastWords{position:absolute;bottom:5%;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;text-align:center;color:#fff2ce;background:#061925db;border:1px solid #ffdf9c44;padding:10px 21px;border-radius:26px;font:italic bold clamp(17px,2.2vw,28px) Georgia}
+#skipFilm{position:absolute;bottom:5%;right:3%;font-size:14px;padding:7px 14px;min-height:36px}
+@media(max-width:740px){#skipFilm{bottom:14%}#lastWords{bottom:5%}}
+@media(max-height:450px){#lastWords{bottom:2%;padding:5px 16px}}
